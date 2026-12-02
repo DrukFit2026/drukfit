@@ -1,7 +1,7 @@
 {
  "version": 7,
- "generated": "2026-12-02T05:15:37Z",
- "checked": "2026-12-02T05:15:37Z",
+ "generated": "2026-12-02T15:50:42Z",
+ "checked": "2026-12-02T15:50:42Z",
  "last_run_ok": true,
  "sources": {
   "epmc-strength": {
@@ -11,7 +11,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-10-28T20:26:34Z",
-   "last_success": "2026-12-02T05:15:37Z",
+   "last_success": "2026-12-02T15:50:42Z",
    "last_found": 5,
    "last_added": 0
   },
@@ -22,7 +22,7 @@
    "status": "ok",
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-11-20T01:29:10Z",
-   "last_success": "2026-12-02T05:15:37Z",
+   "last_success": "2026-12-02T15:50:42Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -33,9 +33,9 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-02T05:15:37Z",
+   "last_success": "2026-12-02T15:50:42Z",
    "last_found": 6,
-   "last_added": 0
+   "last_added": 1
   },
   "epmc-recovery": {
    "name": "Europe PMC",
@@ -44,7 +44,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-02T05:15:37Z",
+   "last_success": "2026-12-02T15:50:42Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -55,7 +55,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-02T05:15:37Z",
+   "last_success": "2026-12-02T15:50:42Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -66,7 +66,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-02T05:15:37Z",
+   "last_success": "2026-12-02T15:50:42Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -77,7 +77,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-02T05:15:37Z",
+   "last_success": "2026-12-02T15:50:42Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -88,7 +88,7 @@
    "status": "ok",
    "last_error": "OSError: first scheduled refresh has not run yet",
    "last_error_at": "2026-10-13T05:07:38Z",
-   "last_success": "2026-12-02T05:15:37Z",
+   "last_success": "2026-12-02T15:50:42Z",
    "last_found": 1,
    "last_added": 0
   },
@@ -97,9 +97,9 @@
    "category": "archery",
    "enabled": true,
    "status": "ok",
-   "last_success": "2026-12-02T05:15:37Z",
+   "last_success": "2026-12-02T15:50:42Z",
    "last_found": 6,
-   "last_added": 0,
+   "last_added": 1,
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-11-27T02:31:17Z"
   }
@@ -131,6 +131,34 @@
    "open_access": true,
    "imported": "2026-12-01",
    "link_checked": "2026-12-01",
+   "status": "auto-checked"
+  },
+  {
+   "id": "doi-10-1123-ijspp-2026-0234",
+   "kind": "research",
+   "category": "archery",
+   "title": "Consistent Performance in Team Versus Individual Matches Among Elite Archers: A Longitudinal Exploratory Case-Series Study",
+   "source": "International journal of sports physiology and performance",
+   "source_title": "Consistent Performance in Team Versus Individual Matches Among Elite Archers: A Longitudinal Exploratory Case-Series Study",
+   "via": "Europe PMC",
+   "authors": "Yuan SC, Chang CK.",
+   "study_type": "study",
+   "participants": null,
+   "url": "https://doi.org/10.1123/ijspp.2026-0234",
+   "record_url": "https://europepmc.org/article/MED/43118906",
+   "doi": "10.1123/ijspp.2026-0234",
+   "pmid": "43118906",
+   "published": "2026-12-01",
+   "summary": "Study, published in International journal of sports physiology and performance in December 2026. The study's title: \"Consistent Performance in Team Versus Individual Matches Among Elite Archers: A Longitudinal Exploratory Case-Series Study.\" Read the source for its methods and full results.",
+   "quote": "This stability is supported by individualized autonomic regulatory strategies rather than a uniform response pattern.",
+   "quote_from": "the study's abstract",
+   "limitations": [
+    "Preliminary or pilot findings: needs confirming in larger studies."
+   ],
+   "why": "Strong, balanced shoulders and upper back support a steady draw, end after end.",
+   "open_access": false,
+   "imported": "2026-12-02",
+   "link_checked": "2026-12-02",
    "status": "auto-checked"
   },
   {
@@ -246,6 +274,35 @@
    "open_access": true,
    "imported": "2026-11-21",
    "link_checked": "2026-11-21",
+   "status": "auto-checked"
+  },
+  {
+   "id": "doi-10-1016-j-ajcnut-2026-101542",
+   "kind": "research",
+   "category": "nutrition",
+   "title": "A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression",
+   "source": "The American journal of clinical nutrition",
+   "source_title": "A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression",
+   "via": "Europe PMC",
+   "authors": "Belfield AE, Korzepa M, Waddell A, Rogers LM, Quinlan JI, Breen L.",
+   "study_type": "meta-analysis",
+   "participants": 2135,
+   "url": "https://doi.org/10.1016/j.ajcnut.2026.101542",
+   "record_url": "https://europepmc.org/article/MED/43119536",
+   "doi": "10.1016/j.ajcnut.2026.101542",
+   "pmid": "43119536",
+   "published": "2026-11-12",
+   "summary": "Meta-analysis, published in The American journal of clinical nutrition in November 2026. The study's title: \"A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression.\" Read the source for its methods and full results.",
+   "quote": "This trial was registered at",
+   "quote_from": "the study's abstract",
+   "limitations": [
+    "Preliminary or pilot findings: needs confirming in larger studies.",
+    "Pools earlier studies: it is only as strong as the studies it includes."
+   ],
+   "why": "What and how much you eat changes how well you adapt to training.",
+   "open_access": false,
+   "imported": "2026-12-02",
+   "link_checked": "2026-12-02",
    "status": "auto-checked"
   },
   {
@@ -2323,6 +2380,30 @@
  ],
  "log": [
   {
+   "at": "2026-12-02T15:50:42Z",
+   "sources": {
+    "epmc-strength": "ok: 5 found, 0 new",
+    "epmc-technique": "ok: 4 found, 0 new",
+    "epmc-nutrition": "ok: 6 found, 1 new",
+    "epmc-recovery": "ok: 6 found, 0 new",
+    "epmc-research": "ok: 6 found, 0 new",
+    "epmc-tech": "ok: 4 found, 0 new",
+    "epmc-motivation": "ok: 4 found, 0 new",
+    "nih-newsinhealth": "ok: 1 found, 0 new",
+    "epmc-archery": "ok: 6 found, 1 new"
+   },
+   "added": 2,
+   "notes": [
+    "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
+    "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
+    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
+    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
+    "epmc-tech: skipped clinical or off-topic study: Effects of Telerehabilitation With Exercise as the Core Component on P",
+    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul",
+    "epmc-motivation: skipped clinical or off-topic study: Comparative effectiveness of telerehabilitation vs. face-to-face rehab"
+   ]
+  },
+  {
    "at": "2026-12-02T05:15:37Z",
    "sources": {
     "epmc-strength": "ok: 5 found, 0 new",
@@ -2990,31 +3071,6 @@
   },
   {
    "at": "2026-11-17T17:15:47Z",
-   "sources": {
-    "epmc-strength": "ok: 5 found, 0 new",
-    "epmc-technique": "ok: 3 found, 0 new",
-    "epmc-nutrition": "ok: 6 found, 0 new",
-    "epmc-recovery": "ok: 6 found, 0 new",
-    "epmc-research": "ok: 5 found, 0 new",
-    "epmc-tech": "ok: 4 found, 0 new",
-    "epmc-motivation": "ok: 5 found, 0 new",
-    "nih-newsinhealth": "ok: 1 found, 0 new",
-    "epmc-archery": "ok: 6 found, 0 new"
-   },
-   "added": 0,
-   "notes": [
-    "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
-    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
-    "epmc-technique: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
-    "epmc-technique: skipped clinical or off-topic study: Effect of Combined Aerobic and Resistance Training on Exercise Capacit",
-    "epmc-research: skipped clinical or off-topic study: Optimal exercise dose for resistance training to improve HbA1c levels ",
-    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
-    "epmc-tech: skipped clinical or off-topic study: Effects of Telerehabilitation With Exercise as the Core Component on P",
-    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul"
-   ]
-  },
-  {
-   "at": "2026-11-17T02:41:19Z",
    "sources": {
     "epmc-strength": "ok: 5 found, 0 new",
     "epmc-technique": "ok: 3 found, 0 new",
