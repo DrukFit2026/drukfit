@@ -1,16 +1,16 @@
 {
  "version": 7,
- "generated": "2026-12-03T20:20:54Z",
- "checked": "2026-12-03T20:20:54Z",
- "last_run_ok": true,
+ "generated": "2026-12-04T16:33:25Z",
+ "checked": "2026-12-04T16:33:25Z",
+ "last_run_ok": false,
  "sources": {
   "epmc-strength": {
    "name": "Europe PMC",
    "category": "strength",
    "enabled": true,
-   "status": "ok",
-   "last_error": "OSError: HTTP 503",
-   "last_error_at": "2026-10-28T20:26:34Z",
+   "status": "error",
+   "last_error": "OSError: TimeoutError: The read operation timed out",
+   "last_error_at": "2026-12-04T16:33:25Z",
    "last_success": "2026-12-03T20:20:54Z",
    "last_found": 5,
    "last_added": 0
@@ -22,9 +22,9 @@
    "status": "ok",
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-11-20T01:29:10Z",
-   "last_success": "2026-12-03T20:20:54Z",
+   "last_success": "2026-12-04T16:33:25Z",
    "last_found": 4,
-   "last_added": 1
+   "last_added": 0
   },
   "epmc-nutrition": {
    "name": "Europe PMC",
@@ -33,7 +33,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-03T20:20:54Z",
+   "last_success": "2026-12-04T16:33:25Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -44,7 +44,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-03T20:20:54Z",
+   "last_success": "2026-12-04T16:33:25Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -55,7 +55,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-03T20:20:54Z",
+   "last_success": "2026-12-04T16:33:25Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -66,7 +66,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-03T20:20:54Z",
+   "last_success": "2026-12-04T16:33:25Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -77,9 +77,9 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-03T20:20:54Z",
+   "last_success": "2026-12-04T16:33:25Z",
    "last_found": 4,
-   "last_added": 0
+   "last_added": 1
   },
   "nih-newsinhealth": {
    "name": "NIH News in Health",
@@ -88,7 +88,7 @@
    "status": "ok",
    "last_error": "OSError: first scheduled refresh has not run yet",
    "last_error_at": "2026-10-13T05:07:38Z",
-   "last_success": "2026-12-03T20:20:54Z",
+   "last_success": "2026-12-04T16:33:25Z",
    "last_found": 1,
    "last_added": 0
   },
@@ -97,14 +97,42 @@
    "category": "archery",
    "enabled": true,
    "status": "ok",
-   "last_success": "2026-12-03T20:20:54Z",
+   "last_success": "2026-12-04T16:33:25Z",
    "last_found": 6,
-   "last_added": 0,
+   "last_added": 1,
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-11-27T02:31:17Z"
   }
  },
  "items": [
+  {
+   "id": "doi-10-1371-journal-pone-0362173",
+   "kind": "research",
+   "category": "archery",
+   "title": "The effect of scapular stabilizing exercises on muscle strength and shoulder joint function in competitive archers",
+   "source": "PloS one",
+   "source_title": "The effect of scapular stabilizing exercises on muscle strength and shoulder joint function in competitive archers",
+   "via": "Europe PMC",
+   "authors": "Gheitasi M, Babaei S, Rezaei H.",
+   "study_type": "study",
+   "participants": null,
+   "url": "https://doi.org/10.1371/journal.pone.0362173",
+   "record_url": "https://europepmc.org/article/MED/43131190",
+   "doi": "10.1371/journal.pone.0362173",
+   "pmid": "43131190",
+   "published": "2026-12-03",
+   "summary": "Study, published in PloS one in December 2026. The study's title: \"The effect of scapular stabilizing exercises on muscle strength and shoulder joint function in competitive archers.\" Read the source for its methods and full results.",
+   "quote": "Given the sample size, these findings should not be interpreted as evidence that scapular stabilizing exercises have no effect on strength or proprioception; longer interventions or larger samples may yield different results.",
+   "quote_from": "the study's abstract",
+   "limitations": [
+    "Shows an association, not proof of cause and effect."
+   ],
+   "why": "Strong, balanced shoulders and upper back support a steady draw, end after end.",
+   "open_access": false,
+   "imported": "2026-12-04",
+   "link_checked": "2026-12-04",
+   "status": "auto-checked"
+  },
   {
    "id": "doi-10-1002-jcsm-70445",
    "kind": "research",
@@ -159,6 +187,35 @@
    "open_access": false,
    "imported": "2026-12-02",
    "link_checked": "2026-12-02",
+   "status": "auto-checked"
+  },
+  {
+   "id": "doi-10-52082-jssm-2026-1009",
+   "kind": "research",
+   "category": "motivation",
+   "title": "Program Structure Shapes Behavior: A Randomized Pilot Trial Comparing Rigidly Structured and Choice-Based Semi-Structured Exercise Training in Sedentary Adults",
+   "source": "Journal of sports science & medicine",
+   "source_title": "Program Structure Shapes Behavior: A Randomized Pilot Trial Comparing Rigidly Structured and Choice-Based Semi-Structured Exercise Training in Sedentary Adults",
+   "via": "Europe PMC",
+   "authors": "Montgomery TR, Huzinga P, Magden K, Rothwell L, Grant DM.",
+   "study_type": "randomised controlled trial",
+   "participants": 15,
+   "url": "https://doi.org/10.52082/jssm.2026.1009",
+   "record_url": "https://europepmc.org/article/MED/43129744",
+   "doi": "10.52082/jssm.2026.1009",
+   "pmid": "43129744",
+   "published": "2026-12-01",
+   "summary": "Randomised controlled trial with 15 participants, published in Journal of sports science & medicine in December 2026. The study's title: \"Program Structure Shapes Behavior: A Randomized Pilot Trial Comparing Rigidly Structured and Choice-Based Semi-Structured Exercise Training in Sedentary Adults.\" Read the source for its methods and full results.",
+   "quote": "Because perceived autonomy support, basic psychological need satisfaction, and BREQ-3 subscale trajectories were not directly analyzed in this pilot report, mechanistic interpretations should be considered preliminary.",
+   "quote_from": "the study's abstract",
+   "limitations": [
+    "Small study (15 participants): results may not generalise.",
+    "Preliminary or pilot findings: needs confirming in larger studies."
+   ],
+   "why": "Staying consistent for months matters more than any single workout.",
+   "open_access": false,
+   "imported": "2026-12-04",
+   "link_checked": "2026-12-04",
    "status": "auto-checked"
   },
   {
@@ -2408,6 +2465,29 @@
  ],
  "log": [
   {
+   "at": "2026-12-04T16:33:25Z",
+   "sources": {
+    "epmc-strength": "error: OSError: TimeoutError: The read operation timed out",
+    "epmc-technique": "ok: 4 found, 0 new",
+    "epmc-nutrition": "ok: 6 found, 0 new",
+    "epmc-recovery": "ok: 6 found, 0 new",
+    "epmc-research": "ok: 6 found, 0 new",
+    "epmc-tech": "ok: 4 found, 0 new",
+    "epmc-motivation": "ok: 4 found, 1 new",
+    "nih-newsinhealth": "ok: 1 found, 0 new",
+    "epmc-archery": "ok: 6 found, 1 new"
+   },
+   "added": 2,
+   "notes": [
+    "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
+    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
+    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
+    "epmc-tech: skipped clinical or off-topic study: Effects of Telerehabilitation With Exercise as the Core Component on P",
+    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul",
+    "epmc-motivation: skipped clinical or off-topic study: Comparative effectiveness of telerehabilitation vs. face-to-face rehab"
+   ]
+  },
+  {
    "at": "2026-12-03T20:20:54Z",
    "sources": {
     "epmc-strength": "ok: 5 found, 0 new",
@@ -3092,31 +3172,6 @@
     "epmc-research: skipped clinical or off-topic study: Optimal exercise dose for resistance training to improve HbA1c levels ",
     "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
     "epmc-tech: skipped clinical or off-topic study: Effects of Telerehabilitation With Exercise as the Core Component on P",
-    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul"
-   ]
-  },
-  {
-   "at": "2026-11-18T16:50:51Z",
-   "sources": {
-    "epmc-strength": "ok: 5 found, 0 new",
-    "epmc-technique": "ok: 4 found, 1 new",
-    "epmc-nutrition": "ok: 6 found, 0 new",
-    "epmc-recovery": "ok: 6 found, 0 new",
-    "epmc-research": "ok: 5 found, 0 new",
-    "epmc-tech": "ok: 3 found, 0 new",
-    "epmc-motivation": "ok: 5 found, 0 new",
-    "nih-newsinhealth": "ok: 1 found, 0 new",
-    "epmc-archery": "ok: 6 found, 0 new"
-   },
-   "added": 1,
-   "notes": [
-    "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
-    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
-    "epmc-technique: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
-    "epmc-research: skipped clinical or off-topic study: Optimal exercise dose for resistance training to improve HbA1c levels ",
-    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
-    "epmc-tech: skipped clinical or off-topic study: Effects of Telerehabilitation With Exercise as the Core Component on P",
-    "epmc-tech: skipped clinical or off-topic study: Digital Health Technology for Improving Physical Function in Adults Wi",
     "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul"
    ]
   }
