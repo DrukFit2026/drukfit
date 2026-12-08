@@ -1,7 +1,7 @@
 {
  "version": 7,
- "generated": "2026-12-07T21:14:25Z",
- "checked": "2026-12-07T21:14:25Z",
+ "generated": "2026-12-08T06:35:11Z",
+ "checked": "2026-12-08T06:35:11Z",
  "last_run_ok": true,
  "sources": {
   "epmc-strength": {
@@ -11,7 +11,7 @@
    "status": "ok",
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-12-05T16:43:05Z",
-   "last_success": "2026-12-07T21:14:25Z",
+   "last_success": "2026-12-08T06:35:11Z",
    "last_found": 5,
    "last_added": 0
   },
@@ -22,7 +22,7 @@
    "status": "ok",
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-11-20T01:29:10Z",
-   "last_success": "2026-12-07T21:14:25Z",
+   "last_success": "2026-12-08T06:35:11Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -33,7 +33,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-07T21:14:25Z",
+   "last_success": "2026-12-08T06:35:11Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -44,7 +44,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-07T21:14:25Z",
+   "last_success": "2026-12-08T06:35:11Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -55,7 +55,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-07T21:14:25Z",
+   "last_success": "2026-12-08T06:35:11Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -66,9 +66,9 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-07T21:14:25Z",
+   "last_success": "2026-12-08T06:35:11Z",
    "last_found": 4,
-   "last_added": 0
+   "last_added": 1
   },
   "epmc-motivation": {
    "name": "Europe PMC",
@@ -77,7 +77,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-07T21:14:25Z",
+   "last_success": "2026-12-08T06:35:11Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -88,7 +88,7 @@
    "status": "ok",
    "last_error": "OSError: first scheduled refresh has not run yet",
    "last_error_at": "2026-10-13T05:07:38Z",
-   "last_success": "2026-12-07T21:14:25Z",
+   "last_success": "2026-12-08T06:35:11Z",
    "last_found": 1,
    "last_added": 0
   },
@@ -97,7 +97,7 @@
    "category": "archery",
    "enabled": true,
    "status": "ok",
-   "last_success": "2026-12-07T21:14:25Z",
+   "last_success": "2026-12-08T06:35:11Z",
    "last_found": 5,
    "last_added": 0,
    "last_error": "OSError: TimeoutError: The read operation timed out",
@@ -575,6 +575,34 @@
    "open_access": true,
    "imported": "2026-11-26",
    "link_checked": "2026-11-26",
+   "status": "auto-checked"
+  },
+  {
+   "id": "doi-10-1016-j-yebeh-2026-111344",
+   "kind": "research",
+   "category": "tech",
+   "title": "Utilizing wearable activity trackers to promote physical activity in people with epilepsy: a randomized controlled trial",
+   "source": "Epilepsy & behavior : E&B",
+   "source_title": "Utilizing wearable activity trackers to promote physical activity in people with epilepsy: a randomized controlled trial",
+   "via": "Europe PMC",
+   "authors": "Harris KMJ, Skalomenos L, Tran AK, Chang J, Massie A, Harris KT, Hope OA.",
+   "study_type": "randomised controlled trial",
+   "participants": null,
+   "url": "https://doi.org/10.1016/j.yebeh.2026.111344",
+   "record_url": "https://europepmc.org/article/MED/42966131",
+   "doi": "10.1016/j.yebeh.2026.111344",
+   "pmid": "42966131",
+   "published": "2026-10-31",
+   "summary": "Randomised controlled trial, published in Epilepsy & behavior : E&B in October 2026. The study's title: \"Utilizing wearable activity trackers to promote physical activity in people with epilepsy: a randomized controlled trial.\" Read the source for its methods and full results.",
+   "quote": "Significance The use of wearable physical activity trackers in conjunction with smartphone-application-based physical activity challenges and exercise education resulted in a within-intervention-arm improvement in aerobic physical activity in PWE with no change in seizure frequency.",
+   "quote_from": "the study's abstract",
+   "limitations": [
+    "A single study: one result is a data point, not a final answer."
+   ],
+   "why": "Tracking tools only help if what they measure is accurate and useful.",
+   "open_access": false,
+   "imported": "2026-12-08",
+   "link_checked": "2026-12-08",
    "status": "auto-checked"
   },
   {
@@ -2493,6 +2521,31 @@
  ],
  "log": [
   {
+   "at": "2026-12-08T06:35:11Z",
+   "sources": {
+    "epmc-strength": "ok: 5 found, 0 new",
+    "epmc-technique": "ok: 4 found, 0 new",
+    "epmc-nutrition": "ok: 6 found, 0 new",
+    "epmc-recovery": "ok: 6 found, 0 new",
+    "epmc-research": "ok: 6 found, 0 new",
+    "epmc-tech": "ok: 4 found, 1 new",
+    "epmc-motivation": "ok: 4 found, 0 new",
+    "nih-newsinhealth": "ok: 1 found, 0 new",
+    "epmc-archery": "ok: 5 found, 0 new"
+   },
+   "added": 1,
+   "notes": [
+    "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
+    "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
+    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
+    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
+    "epmc-tech: skipped clinical or off-topic study: Effects of Telerehabilitation With Exercise as the Core Component on P",
+    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul",
+    "epmc-motivation: skipped clinical or off-topic study: Comparative effectiveness of telerehabilitation vs. face-to-face rehab",
+    "epmc-archery: skipped clinical or off-topic study: Archery and cognitive function in children and adolescents: a review a"
+   ]
+  },
+  {
    "at": "2026-12-07T21:14:25Z",
    "sources": {
     "epmc-strength": "ok: 5 found, 0 new",
@@ -3164,29 +3217,6 @@
   },
   {
    "at": "2026-11-22T15:48:51Z",
-   "sources": {
-    "epmc-strength": "ok: 5 found, 0 new",
-    "epmc-technique": "ok: 4 found, 0 new",
-    "epmc-nutrition": "ok: 6 found, 0 new",
-    "epmc-recovery": "ok: 6 found, 0 new",
-    "epmc-research": "ok: 6 found, 0 new",
-    "epmc-tech": "ok: 4 found, 0 new",
-    "epmc-motivation": "ok: 5 found, 0 new",
-    "nih-newsinhealth": "ok: 1 found, 0 new",
-    "epmc-archery": "ok: 6 found, 0 new"
-   },
-   "added": 0,
-   "notes": [
-    "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
-    "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
-    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
-    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
-    "epmc-tech: skipped clinical or off-topic study: Effects of Telerehabilitation With Exercise as the Core Component on P",
-    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul"
-   ]
-  },
-  {
-   "at": "2026-11-21T23:58:57Z",
    "sources": {
     "epmc-strength": "ok: 5 found, 0 new",
     "epmc-technique": "ok: 4 found, 0 new",
