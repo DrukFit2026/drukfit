@@ -1,7 +1,7 @@
 {
  "version": 7,
- "generated": "2026-12-10T08:38:31Z",
- "checked": "2026-12-10T08:38:31Z",
+ "generated": "2026-12-11T00:55:43Z",
+ "checked": "2026-12-11T00:55:43Z",
  "last_run_ok": true,
  "sources": {
   "epmc-strength": {
@@ -11,7 +11,7 @@
    "status": "ok",
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-12-05T16:43:05Z",
-   "last_success": "2026-12-10T08:38:31Z",
+   "last_success": "2026-12-11T00:55:43Z",
    "last_found": 5,
    "last_added": 0
   },
@@ -22,7 +22,7 @@
    "status": "ok",
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-11-20T01:29:10Z",
-   "last_success": "2026-12-10T08:38:31Z",
+   "last_success": "2026-12-11T00:55:43Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -33,7 +33,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-10T08:38:31Z",
+   "last_success": "2026-12-11T00:55:43Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -44,7 +44,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-10T08:38:31Z",
+   "last_success": "2026-12-11T00:55:43Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -55,7 +55,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-10T08:38:31Z",
+   "last_success": "2026-12-11T00:55:43Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -66,9 +66,9 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-10T08:38:31Z",
+   "last_success": "2026-12-11T00:55:43Z",
    "last_found": 5,
-   "last_added": 0
+   "last_added": 1
   },
   "epmc-motivation": {
    "name": "Europe PMC",
@@ -77,7 +77,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-10T08:38:31Z",
+   "last_success": "2026-12-11T00:55:43Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -88,7 +88,7 @@
    "status": "ok",
    "last_error": "OSError: first scheduled refresh has not run yet",
    "last_error_at": "2026-10-13T05:07:38Z",
-   "last_success": "2026-12-10T08:38:31Z",
+   "last_success": "2026-12-11T00:55:43Z",
    "last_found": 1,
    "last_added": 0
   },
@@ -97,7 +97,7 @@
    "category": "archery",
    "enabled": true,
    "status": "ok",
-   "last_success": "2026-12-10T08:38:31Z",
+   "last_success": "2026-12-11T00:55:43Z",
    "last_found": 5,
    "last_added": 0,
    "last_error": "OSError: TimeoutError: The read operation timed out",
@@ -1282,6 +1282,36 @@
    "open_access": true,
    "imported": "2026-10-14",
    "link_checked": "2026-10-14",
+   "status": "auto-checked"
+  },
+  {
+   "id": "doi-10-1186-s40359-026-05616-w",
+   "kind": "research",
+   "category": "tech",
+   "title": "Factors associated with the intention to use fitness apps: A systematic review and meta-analysis",
+   "source": "BMC psychology",
+   "source_title": "Factors associated with the intention to use fitness apps: A systematic review and meta-analysis",
+   "via": "Europe PMC",
+   "authors": "Li X, Huang J, Deng Y, Li D, Feng X.",
+   "study_type": "meta-analysis",
+   "participants": 971,
+   "url": "https://doi.org/10.1186/s40359-026-05616-w",
+   "record_url": "https://europepmc.org/article/MED/43161935",
+   "doi": "10.1186/s40359-026-05616-w",
+   "pmid": "43161935",
+   "published": "2026-09-21",
+   "summary": "Meta-analysis, published in BMC psychology in September 2026. The study's title: \"Factors associated with the intention to use fitness apps: A systematic review and meta-analysis.\" Read the source for its methods and full results.",
+   "quote": "Perceived Usefulness and Subjective Norm are the most prominent factors associated with fitness app usage intention. The findings suggest that an integrated framework combining utilitarian, social, and experiential factors is appropriate for understanding user engagement. However, due to the significant…",
+   "quote_from": "the study's abstract",
+   "limitations": [
+    "Preliminary or pilot findings: needs confirming in larger studies.",
+    "Shows an association, not proof of cause and effect.",
+    "Pools earlier studies: it is only as strong as the studies it includes."
+   ],
+   "why": "Tracking tools only help if what they measure is accurate and useful.",
+   "open_access": false,
+   "imported": "2026-12-11",
+   "link_checked": "2026-12-11",
    "status": "auto-checked"
   },
   {
@@ -2521,6 +2551,30 @@
  ],
  "log": [
   {
+   "at": "2026-12-11T00:55:43Z",
+   "sources": {
+    "epmc-strength": "ok: 5 found, 0 new",
+    "epmc-technique": "ok: 4 found, 0 new",
+    "epmc-nutrition": "ok: 6 found, 0 new",
+    "epmc-recovery": "ok: 6 found, 0 new",
+    "epmc-research": "ok: 6 found, 0 new",
+    "epmc-tech": "ok: 5 found, 1 new",
+    "epmc-motivation": "ok: 4 found, 0 new",
+    "nih-newsinhealth": "ok: 1 found, 0 new",
+    "epmc-archery": "ok: 5 found, 0 new"
+   },
+   "added": 1,
+   "notes": [
+    "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
+    "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
+    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
+    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
+    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul",
+    "epmc-motivation: skipped clinical or off-topic study: Comparative effectiveness of telerehabilitation vs. face-to-face rehab",
+    "epmc-archery: skipped clinical or off-topic study: Archery and cognitive function in children and adolescents: a review a"
+   ]
+  },
+  {
    "at": "2026-12-10T08:38:31Z",
    "sources": {
     "epmc-strength": "ok: 5 found, 0 new",
@@ -3215,30 +3269,6 @@
     "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
     "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
     "epmc-tech: skipped clinical or off-topic study: Effects of Telerehabilitation With Exercise as the Core Component on P",
-    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul"
-   ]
-  },
-  {
-   "at": "2026-11-24T19:14:29Z",
-   "sources": {
-    "epmc-strength": "ok: 5 found, 0 new",
-    "epmc-technique": "ok: 4 found, 0 new",
-    "epmc-nutrition": "ok: 6 found, 0 new",
-    "epmc-recovery": "ok: 6 found, 0 new",
-    "epmc-research": "ok: 6 found, 0 new",
-    "epmc-tech": "ok: 3 found, 0 new",
-    "epmc-motivation": "ok: 5 found, 0 new",
-    "nih-newsinhealth": "ok: 1 found, 0 new",
-    "epmc-archery": "ok: 6 found, 0 new"
-   },
-   "added": 0,
-   "notes": [
-    "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
-    "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
-    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
-    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
-    "epmc-tech: skipped clinical or off-topic study: Effects of Telerehabilitation With Exercise as the Core Component on P",
-    "epmc-tech: skipped clinical or off-topic study: Digital Health Technology for Improving Physical Function in Adults Wi",
     "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul"
    ]
   }
