@@ -1,7 +1,7 @@
 {
  "version": 7,
- "generated": "2026-12-12T10:20:51Z",
- "checked": "2026-12-12T10:20:51Z",
+ "generated": "2026-12-12T23:33:46Z",
+ "checked": "2026-12-12T23:33:46Z",
  "last_run_ok": true,
  "sources": {
   "epmc-strength": {
@@ -11,7 +11,7 @@
    "status": "ok",
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-12-05T16:43:05Z",
-   "last_success": "2026-12-12T10:20:51Z",
+   "last_success": "2026-12-12T23:33:46Z",
    "last_found": 5,
    "last_added": 0
   },
@@ -22,7 +22,7 @@
    "status": "ok",
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-11-20T01:29:10Z",
-   "last_success": "2026-12-12T10:20:51Z",
+   "last_success": "2026-12-12T23:33:46Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -33,7 +33,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-12T10:20:51Z",
+   "last_success": "2026-12-12T23:33:46Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -44,7 +44,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-12T10:20:51Z",
+   "last_success": "2026-12-12T23:33:46Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -55,7 +55,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-12T10:20:51Z",
+   "last_success": "2026-12-12T23:33:46Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -66,7 +66,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-12T10:20:51Z",
+   "last_success": "2026-12-12T23:33:46Z",
    "last_found": 5,
    "last_added": 0
   },
@@ -77,7 +77,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-11-05T08:47:24Z",
-   "last_success": "2026-12-12T10:20:51Z",
+   "last_success": "2026-12-12T23:33:46Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -88,7 +88,7 @@
    "status": "ok",
    "last_error": "OSError: first scheduled refresh has not run yet",
    "last_error_at": "2026-10-13T05:07:38Z",
-   "last_success": "2026-12-12T10:20:51Z",
+   "last_success": "2026-12-12T23:33:46Z",
    "last_found": 1,
    "last_added": 0
   },
@@ -97,14 +97,42 @@
    "category": "archery",
    "enabled": true,
    "status": "ok",
-   "last_success": "2026-12-12T10:20:51Z",
+   "last_success": "2026-12-12T23:33:46Z",
    "last_found": 5,
-   "last_added": 0,
+   "last_added": 1,
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-11-27T02:31:17Z"
   }
  },
  "items": [
+  {
+   "id": "doi-10-1007-s10548-026-01289-1",
+   "kind": "research",
+   "category": "archery",
+   "title": "Neural Efficiency During Archery Shooting: An fNIRS Comparison of Cortical Haemodynamic Responses between Expert and Novice Archers",
+   "source": "Brain topography",
+   "source_title": "Neural Efficiency During Archery Shooting: An fNIRS Comparison of Cortical Haemodynamic Responses between Expert and Novice Archers",
+   "via": "Europe PMC",
+   "authors": "Seo JP, Kim BG, Ding Y, Ryu HJ.",
+   "study_type": "study",
+   "participants": null,
+   "url": "https://doi.org/10.1007/s10548-026-01289-1",
+   "record_url": "https://europepmc.org/article/MED/43173340",
+   "doi": "10.1007/s10548-026-01289-1",
+   "pmid": "43173340",
+   "published": "2026-12-12",
+   "summary": "Study, published in Brain topography in December 2026. The study's title: \"Neural Efficiency During Archery Shooting: An fNIRS Comparison of Cortical Haemodynamic Responses between Expert and Novice Archers.\" Read the source for its methods and full results.",
+   "quote": "These findings are consistent with the neural efficiency hypothesis and identify Broca's area and the subcentral area as regions whose recruitment distinguishes novice from expert archery performance; the mechanisms underlying these regional differences remain to be tested with behavioural measures.",
+   "quote_from": "the study's abstract",
+   "limitations": [
+    "Shows an association, not proof of cause and effect."
+   ],
+   "why": "Strong, balanced shoulders and upper back support a steady draw, end after end.",
+   "open_access": false,
+   "imported": "2026-12-12",
+   "link_checked": "2026-12-12",
+   "status": "auto-checked"
+  },
   {
    "id": "doi-10-1371-journal-pone-0362173",
    "kind": "research",
@@ -2551,6 +2579,30 @@
  ],
  "log": [
   {
+   "at": "2026-12-12T23:33:46Z",
+   "sources": {
+    "epmc-strength": "ok: 5 found, 0 new",
+    "epmc-technique": "ok: 4 found, 0 new",
+    "epmc-nutrition": "ok: 6 found, 0 new",
+    "epmc-recovery": "ok: 6 found, 0 new",
+    "epmc-research": "ok: 6 found, 0 new",
+    "epmc-tech": "ok: 5 found, 0 new",
+    "epmc-motivation": "ok: 4 found, 0 new",
+    "nih-newsinhealth": "ok: 1 found, 0 new",
+    "epmc-archery": "ok: 5 found, 1 new"
+   },
+   "added": 1,
+   "notes": [
+    "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
+    "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
+    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
+    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
+    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul",
+    "epmc-motivation: skipped clinical or off-topic study: Comparative effectiveness of telerehabilitation vs. face-to-face rehab",
+    "epmc-archery: skipped clinical or off-topic study: Archery and cognitive function in children and adolescents: a review a"
+   ]
+  },
+  {
    "at": "2026-12-12T10:20:51Z",
    "sources": {
     "epmc-strength": "ok: 5 found, 0 new",
@@ -3239,29 +3291,6 @@
     "epmc-archery": "error: OSError: TimeoutError: The read operation timed out"
    },
    "added": 0,
-   "notes": [
-    "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
-    "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
-    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
-    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
-    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul",
-    "epmc-motivation: skipped clinical or off-topic study: Comparative effectiveness of telerehabilitation vs. face-to-face rehab"
-   ]
-  },
-  {
-   "at": "2026-11-26T18:00:04Z",
-   "sources": {
-    "epmc-strength": "ok: 5 found, 0 new",
-    "epmc-technique": "ok: 4 found, 1 new",
-    "epmc-nutrition": "ok: 6 found, 0 new",
-    "epmc-recovery": "ok: 6 found, 0 new",
-    "epmc-research": "ok: 6 found, 0 new",
-    "epmc-tech": "ok: 5 found, 1 new",
-    "epmc-motivation": "ok: 4 found, 0 new",
-    "nih-newsinhealth": "ok: 1 found, 0 new",
-    "epmc-archery": "ok: 6 found, 0 new"
-   },
-   "added": 2,
    "notes": [
     "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
     "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
