@@ -1,7 +1,7 @@
 {
  "version": 7,
- "generated": "2026-12-23T00:01:25Z",
- "checked": "2026-12-23T00:01:25Z",
+ "generated": "2026-12-23T15:23:51Z",
+ "checked": "2026-12-23T15:23:51Z",
  "last_run_ok": true,
  "sources": {
   "epmc-strength": {
@@ -11,7 +11,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-12-17T01:11:48Z",
-   "last_success": "2026-12-23T00:01:25Z",
+   "last_success": "2026-12-23T15:23:51Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -22,7 +22,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-12-17T01:11:48Z",
-   "last_success": "2026-12-23T00:01:25Z",
+   "last_success": "2026-12-23T15:23:51Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -33,7 +33,7 @@
    "status": "ok",
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-12-17T14:46:21Z",
-   "last_success": "2026-12-23T00:01:25Z",
+   "last_success": "2026-12-23T15:23:51Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -44,7 +44,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-12-17T01:11:48Z",
-   "last_success": "2026-12-23T00:01:25Z",
+   "last_success": "2026-12-23T15:23:51Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -55,7 +55,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-12-17T01:11:48Z",
-   "last_success": "2026-12-23T00:01:25Z",
+   "last_success": "2026-12-23T15:23:51Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -66,7 +66,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-12-17T01:11:48Z",
-   "last_success": "2026-12-23T00:01:25Z",
+   "last_success": "2026-12-23T15:23:51Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -77,9 +77,9 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-12-17T01:11:48Z",
-   "last_success": "2026-12-23T00:01:25Z",
+   "last_success": "2026-12-23T15:23:51Z",
    "last_found": 4,
-   "last_added": 0
+   "last_added": 1
   },
   "nih-newsinhealth": {
    "name": "NIH News in Health",
@@ -88,7 +88,7 @@
    "status": "ok",
    "last_error": "OSError: first scheduled refresh has not run yet",
    "last_error_at": "2026-10-13T05:07:38Z",
-   "last_success": "2026-12-23T00:01:25Z",
+   "last_success": "2026-12-23T15:23:51Z",
    "last_found": 1,
    "last_added": 0
   },
@@ -97,7 +97,7 @@
    "category": "archery",
    "enabled": true,
    "status": "ok",
-   "last_success": "2026-12-23T00:01:25Z",
+   "last_success": "2026-12-23T15:23:51Z",
    "last_found": 5,
    "last_added": 0,
    "last_error": "OSError: HTTP 503",
@@ -615,6 +615,34 @@
    "open_access": true,
    "imported": "2026-11-19",
    "link_checked": "2026-11-19",
+   "status": "auto-checked"
+  },
+  {
+   "id": "doi-10-1016-j-lanhl-2026-100915",
+   "kind": "research",
+   "category": "motivation",
+   "title": "Building the future for active ageing: a scoping meta-review of progress and prospects for physical activity promotion in later life",
+   "source": "The lancet. Healthy longevity",
+   "source_title": "Building the future for active ageing: a scoping meta-review of progress and prospects for physical activity promotion in later life",
+   "via": "Europe PMC",
+   "authors": "King AC, Espinosa PR, Rovzar CM, De la Vega-Taboada E, Stathi A.",
+   "study_type": "meta-analysis",
+   "participants": null,
+   "url": "https://doi.org/10.1016/j.lanhl.2026.100915",
+   "record_url": "https://europepmc.org/article/MED/43008771",
+   "doi": "10.1016/j.lanhl.2026.100915",
+   "pmid": "43008771",
+   "published": "2026-11-10",
+   "summary": "Meta-analysis, published in The lancet. Healthy longevity in November 2026. The study's title: \"Building the future for active ageing: a scoping meta-review of progress and prospects for physical activity promotion in later life.\" Read the source for its methods and full results.",
+   "quote": "Closing these gaps will require sustained and collaborative efforts across disciplines and settings to support a physically active lifestyle across a highly diverse older adult population.",
+   "quote_from": "the study's abstract",
+   "limitations": [
+    "Pools earlier studies: it is only as strong as the studies it includes."
+   ],
+   "why": "Staying consistent for months matters more than any single workout.",
+   "open_access": false,
+   "imported": "2026-12-23",
+   "link_checked": "2026-12-23",
    "status": "auto-checked"
   },
   {
@@ -2722,6 +2750,30 @@
  ],
  "log": [
   {
+   "at": "2026-12-23T15:23:51Z",
+   "sources": {
+    "epmc-strength": "ok: 6 found, 0 new",
+    "epmc-technique": "ok: 4 found, 0 new",
+    "epmc-nutrition": "ok: 6 found, 0 new",
+    "epmc-recovery": "ok: 6 found, 0 new",
+    "epmc-research": "ok: 6 found, 0 new",
+    "epmc-tech": "ok: 4 found, 0 new",
+    "epmc-motivation": "ok: 4 found, 1 new",
+    "nih-newsinhealth": "ok: 1 found, 0 new",
+    "epmc-archery": "ok: 5 found, 0 new"
+   },
+   "added": 1,
+   "notes": [
+    "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
+    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
+    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
+    "epmc-tech: skipped clinical or off-topic study: Effects of gamification-based exercise interventions on physical activ",
+    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul",
+    "epmc-motivation: skipped clinical or off-topic study: Comparative effectiveness of telerehabilitation vs. face-to-face rehab",
+    "epmc-archery: skipped clinical or off-topic study: Archery and cognitive function in children and adolescents: a review a"
+   ]
+  },
+  {
    "at": "2026-12-23T00:01:25Z",
    "sources": {
     "epmc-strength": "ok: 6 found, 0 new",
@@ -3380,30 +3432,6 @@
   },
   {
    "at": "2026-12-09T04:24:44Z",
-   "sources": {
-    "epmc-strength": "ok: 5 found, 0 new",
-    "epmc-technique": "ok: 4 found, 0 new",
-    "epmc-nutrition": "ok: 6 found, 0 new",
-    "epmc-recovery": "ok: 6 found, 0 new",
-    "epmc-research": "ok: 6 found, 0 new",
-    "epmc-tech": "ok: 5 found, 0 new",
-    "epmc-motivation": "ok: 4 found, 0 new",
-    "nih-newsinhealth": "ok: 1 found, 0 new",
-    "epmc-archery": "ok: 5 found, 0 new"
-   },
-   "added": 0,
-   "notes": [
-    "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
-    "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
-    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
-    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
-    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul",
-    "epmc-motivation: skipped clinical or off-topic study: Comparative effectiveness of telerehabilitation vs. face-to-face rehab",
-    "epmc-archery: skipped clinical or off-topic study: Archery and cognitive function in children and adolescents: a review a"
-   ]
-  },
-  {
-   "at": "2026-12-08T19:55:52Z",
    "sources": {
     "epmc-strength": "ok: 5 found, 0 new",
     "epmc-technique": "ok: 4 found, 0 new",
