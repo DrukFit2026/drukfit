@@ -1,7 +1,7 @@
 {
  "version": 7,
- "generated": "2026-12-30T00:59:19Z",
- "checked": "2026-12-30T00:59:19Z",
+ "generated": "2026-12-30T15:41:28Z",
+ "checked": "2026-12-30T15:41:28Z",
  "last_run_ok": true,
  "sources": {
   "epmc-strength": {
@@ -11,9 +11,9 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-12-17T01:11:48Z",
-   "last_success": "2026-12-30T00:59:19Z",
+   "last_success": "2026-12-30T15:41:28Z",
    "last_found": 6,
-   "last_added": 1
+   "last_added": 0
   },
   "epmc-technique": {
    "name": "Europe PMC",
@@ -22,7 +22,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-12-17T01:11:48Z",
-   "last_success": "2026-12-30T00:59:19Z",
+   "last_success": "2026-12-30T15:41:28Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -33,7 +33,7 @@
    "status": "ok",
    "last_error": "OSError: TimeoutError: The read operation timed out",
    "last_error_at": "2026-12-17T14:46:21Z",
-   "last_success": "2026-12-30T00:59:19Z",
+   "last_success": "2026-12-30T15:41:28Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -44,7 +44,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-12-17T01:11:48Z",
-   "last_success": "2026-12-30T00:59:19Z",
+   "last_success": "2026-12-30T15:41:28Z",
    "last_found": 6,
    "last_added": 1
   },
@@ -55,7 +55,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-12-17T01:11:48Z",
-   "last_success": "2026-12-30T00:59:19Z",
+   "last_success": "2026-12-30T15:41:28Z",
    "last_found": 6,
    "last_added": 0
   },
@@ -66,7 +66,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-12-17T01:11:48Z",
-   "last_success": "2026-12-30T00:59:19Z",
+   "last_success": "2026-12-30T15:41:28Z",
    "last_found": 3,
    "last_added": 0
   },
@@ -77,7 +77,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 503",
    "last_error_at": "2026-12-17T01:11:48Z",
-   "last_success": "2026-12-30T00:59:19Z",
+   "last_success": "2026-12-30T15:41:28Z",
    "last_found": 4,
    "last_added": 0
   },
@@ -88,7 +88,7 @@
    "status": "ok",
    "last_error": "OSError: HTTP 403",
    "last_error_at": "2026-12-29T02:40:55Z",
-   "last_success": "2026-12-30T00:59:19Z",
+   "last_success": "2026-12-30T15:41:28Z",
    "last_found": 1,
    "last_added": 0
   },
@@ -97,7 +97,7 @@
    "category": "archery",
    "enabled": true,
    "status": "ok",
-   "last_success": "2026-12-30T00:59:19Z",
+   "last_success": "2026-12-30T15:41:28Z",
    "last_found": 5,
    "last_added": 0,
    "last_error": "OSError: HTTP 503",
@@ -105,6 +105,34 @@
   }
  },
  "items": [
+  {
+   "id": "doi-10-1080-15502783-2026-2759423",
+   "kind": "research",
+   "category": "recovery",
+   "title": "Effects of polyphenol-rich food supplementation on post-exercise recovery in team sport athletes: a systematic review and three-level meta-analysis",
+   "source": "Journal of the International Society of Sports Nutrition",
+   "source_title": "Effects of polyphenol-rich food supplementation on post-exercise recovery in team sport athletes: a systematic review and three-level meta-analysis",
+   "via": "Europe PMC",
+   "authors": "Wang T, Li J, Zhang Y, Deng H, Meng F, Zhang Y, Zhang X.",
+   "study_type": "meta-analysis",
+   "participants": 187,
+   "url": "https://doi.org/10.1080/15502783.2026.2759423",
+   "record_url": "https://europepmc.org/article/MED/43215965",
+   "doi": "10.1080/15502783.2026.2759423",
+   "pmid": "43215965",
+   "published": "2026-12-19",
+   "summary": "Meta-analysis, published in Journal of the International Society of Sports Nutrition in December 2026. The study's title: \"Effects of polyphenol-rich food supplementation on post-exercise recovery in team sport athletes: a systematic review and three-level meta-analysis.\" Read the source for its methods and full results.",
+   "quote": "Polyphenol-rich food supplementation showed positive but statistically nonsignificant effects on selected recovery outcomes in team-sport athletes. Evidence remains inconclusive for biochemical markers and other neuromuscular outcomes. Wide confidence and prediction intervals, particularly for countermovement-jump recovery, indicate considerable uncertainty regarding the…",
+   "quote_from": "the study's abstract",
+   "limitations": [
+    "Pools earlier studies: it is only as strong as the studies it includes."
+   ],
+   "why": "Recovery is when the adaptations from training actually happen.",
+   "open_access": true,
+   "imported": "2026-12-30",
+   "link_checked": "2026-12-30",
+   "status": "auto-checked"
+  },
   {
    "id": "doi-10-1007-s10548-026-01289-1",
    "kind": "research",
@@ -2806,6 +2834,31 @@
  ],
  "log": [
   {
+   "at": "2026-12-30T15:41:28Z",
+   "sources": {
+    "epmc-strength": "ok: 6 found, 0 new",
+    "epmc-technique": "ok: 4 found, 0 new",
+    "epmc-nutrition": "ok: 6 found, 0 new",
+    "epmc-recovery": "ok: 6 found, 1 new",
+    "epmc-research": "ok: 6 found, 0 new",
+    "epmc-tech": "ok: 3 found, 0 new",
+    "epmc-motivation": "ok: 4 found, 0 new",
+    "nih-newsinhealth": "ok: 1 found, 0 new",
+    "epmc-archery": "ok: 5 found, 0 new"
+   },
+   "added": 1,
+   "notes": [
+    "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
+    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
+    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
+    "epmc-tech: skipped clinical or off-topic study: Effects of gamification-based exercise interventions on physical activ",
+    "epmc-tech: skipped clinical or off-topic study: Association between device-derived daily step counts and patient-repor",
+    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul",
+    "epmc-motivation: skipped clinical or off-topic study: Comparative effectiveness of telerehabilitation vs. face-to-face rehab",
+    "epmc-archery: skipped clinical or off-topic study: Archery and cognitive function in children and adolescents: a review a"
+   ]
+  },
+  {
    "at": "2026-12-30T00:59:19Z",
    "sources": {
     "epmc-strength": "ok: 6 found, 1 new",
@@ -3487,29 +3540,6 @@
    "added": 0,
    "notes": [
     "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
-    "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
-    "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul",
-    "epmc-motivation: skipped clinical or off-topic study: Comparative effectiveness of telerehabilitation vs. face-to-face rehab"
-   ]
-  },
-  {
-   "at": "2026-12-16T03:21:36Z",
-   "sources": {
-    "epmc-strength": "ok: 5 found, 0 new",
-    "epmc-technique": "ok: 4 found, 0 new",
-    "epmc-nutrition": "ok: 6 found, 1 new",
-    "epmc-recovery": "ok: 6 found, 0 new",
-    "epmc-research": "ok: 6 found, 0 new",
-    "epmc-tech": "ok: 5 found, 0 new",
-    "epmc-motivation": "ok: 4 found, 0 new",
-    "nih-newsinhealth": "ok: 1 found, 0 new",
-    "epmc-archery": "error: OSError: TimeoutError: The read operation timed out"
-   },
-   "added": 1,
-   "notes": [
-    "epmc-strength: skipped clinical or off-topic study: Effects of elastic-band resistance training on glycemic control, muscl",
-    "epmc-technique: skipped clinical or off-topic study: Comparative efficacy of different rehabilitation exercise intervention",
-    "epmc-technique: skipped clinical or off-topic study: Comparative effectiveness of non-surgical interventions and their comb",
     "epmc-tech: skipped clinical or off-topic study: Digital Health Technologies for Risk Factor Management and Secondary P",
     "epmc-motivation: skipped clinical or off-topic study: The influence of outcome expectations on adherence to exercise in adul",
     "epmc-motivation: skipped clinical or off-topic study: Comparative effectiveness of telerehabilitation vs. face-to-face rehab"
